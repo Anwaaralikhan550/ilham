@@ -1,0 +1,20 @@
+# Dependencies and build output
+/node_modules
+/.node_modules_partial
+/.next
+/.next-win
+/.next-wsl
+/.next.bak-*
+
+# Local Vercel state
+/.vercel
+
+# Local archives and backup copies
+/*.zip
+/ilham_creatives
+/stitch_remix_of_ilham_creatives_website
+
+# Unused workspace asset dumps
+/logos
+!/public/logos
+!/public/logos/**
